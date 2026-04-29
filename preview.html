@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Mon mini jeu</title>
+</head>
+
+<body style="font-family:Arial; text-align:center; background:#f5f5f5; padding:40px;">
+
+  <h1>🎮 Mon Mini Jeu</h1>
+  <p>Devine le mot 👇</p>
+
+  <div style="background:white; padding:20px; border-radius:10px; max-width:400px; margin:auto;">
+    
+    <p>Indice : Animal qui miaule</p>
+
+    <input id="answer" type="text" placeholder="Ta réponse">
+    <br><br>
+
+    <button onclick="checkAnswer()">Vérifier</button>
+
+    <p id="result"></p>
+
+  </div>
+
+  <script>
+    function checkAnswer() {
+      let answer = document.getElementById("answer").value.toLowerCase();
+
+      if(answer === "chat") {
+        document.getElementById("result").innerHTML = "✅ Bravo !";
+      } else {
+        document.getElementById("result").innerHTML = "❌ Essaie encore";
+      }
+    }
+  </script>
+
+</body>
+</html>
